@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "420724582463",
+    "project_id": "mandaue-ar-furniture-new",
+    "storage_bucket": "mandaue-ar-furniture-new.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:420724582463:android:5e422a73a48056b0cb308a",
+        "android_client_info": {
+          "package_name": "com.mandauefoam.arassistant.ar_furniture_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoCfbYaOvClC73YVE514TGWSrDtvwgzDU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
